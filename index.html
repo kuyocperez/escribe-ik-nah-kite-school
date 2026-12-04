@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ik Nah Kite School | Clases de kitesurf y wing foil en El Cuyo, Yucatán</title>
+<meta name="description" content="Escuela móvil de kitesurf y wing foil en El Cuyo, Yucatán. Clases personalizadas, instructores certificados y equipo incluido.">
+<meta name="theme-color" content="#102c40">
+<meta name="color-scheme" content="light">
+<meta property="og:title" content="Ik Nah Kite School | Kitesurf en El Cuyo">
+<meta property="og:description" content="Aprende kitesurf y wing foil en El Cuyo con una escuela móvil que se acerca al punto acordado.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪁</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{--naranja:#FF6A1A;--turq:#A3C4C9;--azul:#2F5D7C;--arena:#FAF7F2;--carbon:#1C1C1C;--blanco:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:Nunito,system-ui,-apple-system,sans-serif;color:var(--carbon);background:var(--arena);line-height:1.6;font-size:17px}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:"Baloo 2",system-ui,sans-serif;line-height:1.1;font-weight:800}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+section{padding:96px 0}
+::selection{background:var(--naranja);color:#fff}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--naranja);outline-offset:3px}
+.eyebrow{color:var(--naranja);font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:.8rem}
+.h2{font-size:clamp(2rem,4.5vw,3rem);margin:8px 0 16px}
+.lead{max-width:620px;color:#4a4a4a}
+.btn{display:inline-block;padding:14px 26px;border-radius:999px;font-weight:700;text-decoration:none;transition:transform .2s,box-shadow .2s,background .2s;border:2px solid transparent;cursor:pointer;font-family:inherit;font-size:1rem}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.btn-primary{background:var(--naranja);color:#fff}
+.btn-ghost{border-color:#fff;color:#fff;background:transparent}
+.btn-dark{background:var(--azul);color:#fff}
+.photo{position:relative;overflow:hidden;border-radius:22px;background:linear-gradient(135deg,#17384d 0%,#2f5d7c 48%,#a3c4c9 100%)}
+.photo.image-missing{background:radial-gradient(ellipse at 75% 20%,rgba(255,255,255,.28),transparent 28%),linear-gradient(145deg,#102c40 0%,#2f5d7c 54%,#a3c4c9 100%)}
+.photo.image-missing:after{content:"IK’NAH  ·  EL CUYO";position:absolute;left:18px;bottom:16px;color:rgba(255,255,255,.82);font-size:.72rem;font-weight:800;letter-spacing:.18em}
+.hero-bg.image-missing{background-image:radial-gradient(ellipse at 72% 28%,rgba(163,196,201,.5),transparent 24%),linear-gradient(120deg,#102c40 0%,#2f5d7c 52%,#1c1c1c 100%)}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:center 40%;transition:transform .6s}
+.photo:hover img{transform:scale(1.04)}
+.fade{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.fade.in{opacity:1;transform:none}
+.divider{height:36px;background:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 36'><path d='M0 36 Q600 -20 1200 36' fill='none' stroke='%23FF6A1A' stroke-width='4'/></svg>") center/100% 100% no-repeat}
+
+/* HEADER */
+header{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .3s,box-shadow .3s;padding-top:env(safe-area-inset-top,0px)}
+header.scrolled{background:rgba(250,247,242,.97);box-shadow:0 2px 14px rgba(0,0,0,.08)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.logo img{height:44px;width:auto}
+.logo-text{display:none;color:#fff;font-family:"Baloo 2",sans-serif;font-size:1.35rem;font-weight:800;line-height:.85;letter-spacing:.02em}
+.logo-text small{display:block;font:700 .52rem Nunito,sans-serif;letter-spacing:.22em;margin-top:6px}
+header.scrolled .logo-text{color:var(--carbon)}
+.logo.no-image .logo-text{display:block}
+header.scrolled .logo .lt{display:block}
+header:not(.scrolled) .logo .lb{display:block}
+.logo .lt,.logo .lb{display:none}
+.menu{display:flex;gap:26px;list-style:none;align-items:center}
+.menu a{text-decoration:none;font-weight:600;color:var(--carbon);font-size:.95rem}
+header:not(.scrolled) .menu a,header:not(.scrolled) .lang{color:#fff}
+.menu a:hover{color:var(--naranja)}
+.nav-right{display:flex;gap:12px;align-items:center}
+.lang{background:none;border:1.5px solid currentColor;border-radius:999px;padding:4px 12px;font-weight:700;cursor:pointer;color:var(--carbon);font-family:inherit}
+.btn-wa-sm{background:var(--naranja);color:#fff;padding:9px 18px;font-size:.9rem}
+.burger{display:none;background:none;border:0;font-size:1.8rem;cursor:pointer;color:inherit}
+
+/* HERO */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;color:#fff;padding-top:90px;padding-bottom:70px;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background-size:cover;background-position:center 60%;z-index:-2;transform:scale(1.05)}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(28,28,28,.35) 0%,rgba(28,28,28,.55) 60%,rgba(28,28,28,.85) 100%);z-index:-1}
+.hero h1{font-size:clamp(2.6rem,7vw,5.2rem);max-width:820px;margin-bottom:18px}
+.hero h1 span{color:var(--naranja)}
+.hero p{font-size:clamp(1.05rem,2vw,1.35rem);max-width:600px;opacity:.95;margin-bottom:32px}
+.hero .btns{display:flex;gap:14px;flex-wrap:wrap}
+.scroll-hint{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);width:26px;height:42px;border:2px solid #fff;border-radius:14px;opacity:.8}
+.scroll-hint::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;background:#fff;border-radius:2px;animation:dot 1.8s infinite}
+@keyframes dot{0%{opacity:0;transform:translateY(0)}50%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
+
+/* BENEFICIOS */
+.benefits{background:var(--azul);color:#fff;padding:26px 0}
+.benefits ul{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;text-align:center}
+.benefits li{font-weight:700;font-size:.95rem;display:flex;flex-direction:column;align-items:center;gap:6px}
+.benefits .ic{font-size:1.6rem}
+
+/* CURSOS */
+.steps{display:grid;gap:28px;margin-top:48px;position:relative}
+.step{display:grid;grid-template-columns:1fr 1.1fr;gap:32px;align-items:center;background:#fff;border-radius:24px;padding:20px;box-shadow:0 8px 30px rgba(0,0,0,.06)}
+.step:nth-child(even) .photo{order:2}
+.step .photo{aspect-ratio:4/3}
+.step .photo img{object-position:center 65%}
+.step-num{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:var(--naranja);color:#fff;font-family:"Baloo 2";font-weight:800;font-size:1.3rem;margin-bottom:10px}
+.step h3{font-size:1.9rem;margin-bottom:6px}
+.step .goal{color:var(--azul);font-weight:700;margin-bottom:12px}
+.step ul{list-style:none;display:grid;gap:6px;padding:0 0 0 2px}
+.step li::before{content:"✓ ";color:var(--naranja);font-weight:800}
+.step .dur{font-size:.9rem;color:#666;margin-top:12px}
+
+/* WING */
+.wing{background:var(--turq);position:relative}
+.wing-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.wing .photo{aspect-ratio:4/5}
+.wing .tag{display:inline-block;background:var(--carbon);color:#fff;padding:6px 14px;border-radius:999px;font-weight:700;font-size:.85rem;margin-bottom:14px}
+.wing ul{list-style:none;margin:18px 0 28px;display:grid;gap:8px}
+.wing li::before{content:"→ ";color:var(--azul);font-weight:800}
+
+/* PRECIO */
+.price{background:var(--carbon);color:#fff;text-align:center}
+.price-card{max-width:620px;margin:40px auto 0;background:#fff;color:var(--carbon);border-radius:28px;padding:48px 36px;box-shadow:0 20px 60px rgba(0,0,0,.4)}
+.price-card .amount{font-family:"Baloo 2";font-weight:800;font-size:clamp(3rem,8vw,4.6rem);color:var(--naranja);line-height:1}
+.price-card .per{font-weight:700;color:var(--azul);margin-bottom:26px}
+.price-card ul{list-style:none;text-align:left;display:grid;gap:10px;margin:0 auto 30px;max-width:380px}
+.price-card li::before{content:"✔ ";color:var(--naranja);font-weight:800}
+.price-card .btn{width:100%}
+
+/* GALERIA */
+.gallery{columns:3 240px;column-gap:14px;margin-top:44px}
+.gallery .photo{margin-bottom:14px;break-inside:avoid;cursor:zoom-in;border-radius:16px}
+.gallery img{height:auto}
+.lightbox{position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;z-index:100;padding:20px}
+.lightbox.open{display:flex}
+.lightbox img{max-height:90vh;max-width:95vw;border-radius:12px}
+.lightbox button{position:absolute;top:18px;right:22px;background:none;border:0;color:#fff;font-size:2.4rem;cursor:pointer}
+
+/* INSTRUCTORES */
+.inst-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center}
+.inst-grid .photo{aspect-ratio:4/5}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:26px 0}
+.stats div{background:#fff;border-radius:16px;padding:16px;text-align:center;box-shadow:0 4px 16px rgba(0,0,0,.05)}
+.stats strong{display:block;font-family:"Baloo 2";font-size:1.8rem;color:var(--azul);line-height:1.1}
+.stats span{font-size:.85rem;color:#666}
+.testi .by{display:block;font-style:normal;font-weight:700;color:var(--azul);font-size:.9rem;margin-top:6px}
+.testi{background:#fff;border-left:4px solid var(--naranja);padding:18px 20px;border-radius:12px;margin-top:14px;font-style:italic;color:#444}
+
+/* RENTA */
+.rental{background:#fff}
+.rental-box{display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap;background:var(--arena);border-radius:24px;padding:40px;overflow:hidden}
+.rental-box .photo{width:min(380px,100%);aspect-ratio:16/10}
+
+/* EL CUYO */
+.cuyo-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.cuyo-grid .photo{aspect-ratio:3/4}
+.cuyo-points{display:grid;gap:14px;margin-top:22px}
+.cuyo-points div{padding-left:18px;border-left:3px solid var(--turq)}
+.cuyo-points strong{font-family:"Baloo 2";font-size:1.2rem}
+
+/* FAQ */
+details{background:#fff;border-radius:14px;padding:18px 22px;margin-bottom:12px;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.04)}
+summary{font-weight:700;font-size:1.05rem;list-style:none;display:flex;justify-content:space-between}
+summary::after{content:"+";color:var(--naranja);font-size:1.4rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin-top:10px;color:#555}
+.faq{max-width:780px;margin:40px auto 0}
+
+/* CONTACTO */
+.contact{background:var(--azul);color:#fff}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+form{display:grid;gap:14px;background:#fff;color:var(--carbon);padding:30px;border-radius:24px}
+label{display:grid;gap:6px;font-weight:700;font-size:.9rem}
+input,select{font:inherit;padding:12px 14px;border:1.5px solid #cfd8dc;border-radius:12px;background:#fff;width:100%}
+input:focus,select:focus{outline:3px solid var(--turq);border-color:var(--azul)}
+.mobile-note{margin-top:18px;border-radius:18px;background:linear-gradient(135deg,#102c40,#2f5d7c);color:#fff;padding:26px;min-height:150px;display:flex;align-items:center;gap:16px}
+.mobile-note .kite-mark{font-size:2.2rem;flex:0 0 auto}
+.mobile-note strong{display:block;font-family:"Baloo 2",sans-serif;font-size:1.35rem}
+.mobile-note small{display:block;color:#e5f0f1;font-size:.98rem;margin-top:5px}
+
+/* FOOTER */
+footer{background:var(--carbon);color:#bbb;padding:50px 0 110px;font-size:.92rem}
+.foot{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:flex-start}
+footer img{height:56px;width:auto;margin-bottom:12px}
+.footer-wordmark{display:none;color:#fff;font-family:"Baloo 2",sans-serif;font-size:1.1rem;margin-bottom:12px}
+footer .brand-missing .footer-wordmark{display:block}
+footer a{color:#fff;text-decoration:none}
+footer a:hover{color:var(--naranja)}
+.socials{display:flex;gap:14px;margin-top:10px}
+
+/* WA FLOTANTE */
+.wa-float{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:60;background:#25D366;color:#fff;border-radius:999px;padding:14px 20px;font-weight:800;text-decoration:none;box-shadow:0 10px 26px rgba(0,0,0,.25);display:flex;align-items:center;gap:8px}
+
+/* RESPONSIVE */
+@media (max-width:900px){
+  .menu{display:none}
+  .burger{display:block}
+  .menu.open{display:flex;flex-direction:column;position:absolute;top:72px;left:0;right:0;background:var(--arena);padding:24px;gap:18px;box-shadow:0 10px 24px rgba(0,0,0,.1)}
+  .menu.open a{color:var(--carbon)}
+  .step,.wing-grid,.inst-grid,.cuyo-grid,.contact-grid{grid-template-columns:1fr}
+  .step:nth-child(even) .photo{order:0}
+  .step .photo{aspect-ratio:4/5}
+  .step .photo img{object-position:center 70%}
+  .wing .photo{aspect-ratio:4/5}
+  .wing .photo img{object-position:center 40%}
+  .inst-grid .photo,.cuyo-grid .photo{aspect-ratio:4/5}
+  .inst-grid .photo img,.cuyo-grid .photo img{object-position:center 45%}
+  section{padding:64px 0}
+}
+@media (max-width:560px){
+  .btn-wa-sm{display:none}
+  .stats{grid-template-columns:1fr}
+  .hero .btns .btn{width:100%;text-align:center}
+  .price-card{padding:36px 22px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.fade{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <nav class="wrap nav">
+    <a class="logo" href="#inicio" aria-label="Inicio">
+      <img class="lb" src="imagenes/logos/logo-blanco.png" alt="Ik Nah Kite School">
+      <img class="lt" src="imagenes/logos/logo-negro.png" alt="Ik Nah Kite School">
+      <span class="logo-text" aria-label="Ik Nah Kite School">IK NAH <small>KITE SCHOOL</small></span>
+    </a>
+    <ul class="menu" id="menu">
+      <li><a href="#clases" data-es="Clases" data-en="Classes">Clases</a></li>
+      <li><a href="#precio" data-es="Precios" data-en="Prices">Precios</a></li>
+      <li><a href="#galeria" data-es="Galería" data-en="Gallery">Galería</a></li>
+      <li><a href="#instructores" data-es="Instructores" data-en="Instructors">Instructores</a></li>
+      <li><a href="#ubicacion" data-es="Escuela móvil" data-en="Mobile school">Escuela móvil</a></li>
+      <li><a href="#contacto" data-es="Contacto" data-en="Contact">Contacto</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="lang" id="lang" aria-label="Cambiar idioma">EN</button>
+      <a class="btn btn-primary btn-wa-sm" href="#" data-wa data-es="Reservar" data-en="Book">Reservar</a>
+      <button class="burger" id="burger" aria-label="Abrir menú">☰</button>
+    </div>
+  </nav>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="hero-bg" style="background-image:url('imagenes/web/foto-01.webp')" role="img" aria-label="Rider de kitesurf sobre una ola en El Cuyo"></div>
+  <div class="wrap">
+    <p class="eyebrow" style="color:#FFD2B5" data-es="El Cuyo, Yucatán" data-en="El Cuyo, Yucatán">El Cuyo, Yucatán</p>
+    <h1 data-es="Aprende a volar <span>sobre el agua</span>" data-en="Learn to fly <span>over the water</span>">Aprende a volar <span>sobre el agua</span></h1>
+    <p data-es="Clases de kitesurf y wing foil con instructores certificados, equipo incluido y aguas ideales para empezar. Pagas solo las horas que tomas."
+       data-en="Kitesurf and wing foil lessons with certified instructors, equipment included and ideal waters to start. You only pay for the hours you take.">Clases de kitesurf y wing foil con instructores certificados, equipo incluido y aguas ideales para empezar. Pagas solo las horas que tomas.</p>
+    <div class="btns">
+      <a class="btn btn-primary" href="#" data-wa data-es="Reservar mi clase" data-en="Book my lesson">Reservar mi clase</a>
+      <a class="btn btn-ghost" href="#clases" data-es="Ver cursos" data-en="View courses">Ver cursos</a>
+    </div>
+  </div>
+  <div class="scroll-hint" aria-hidden="true"></div>
+</section>
+
+<div class="benefits" aria-label="Beneficios">
+  <ul class="wrap">
+    <li><span class="ic">🎓</span><span data-es="Instructores certificados" data-en="Certified instructors">Instructores certificados</span></li>
+    <li><span class="ic">🪁</span><span data-es="Equipo incluido" data-en="Equipment included">Equipo incluido</span></li>
+    <li><span class="ic">⏱️</span><span data-es="Paga solo las horas que tomas" data-en="Pay only for hours you take">Paga solo las horas que tomas</span></li>
+    <li><span class="ic">👥</span><span data-es="Clases privadas o semiprivadas" data-en="Private or semi-private">Clases privadas o semiprivadas</span></li>
+    <li><span class="ic">💳</span><span data-es="Pago con tarjeta" data-en="Card payments">Pago con tarjeta</span></li>
+  </ul>
+</div>
+
+<section id="clases">
+  <div class="wrap">
+    <p class="eyebrow" data-es="Cursos" data-en="Courses">Cursos</p>
+    <h2 class="h2" data-es="Tu progresión, paso a paso" data-en="Your progression, step by step">Tu progresión, paso a paso</h2>
+    <p class="lead" data-es="Cada módulo tiene una duración estimada de 3 horas, pero avanzas a tu propio ritmo."
+       data-en="Each module takes an estimated 3 hours, but you progress at your own pace.">Cada módulo tiene una duración estimada de 3 horas, pero avanzas a tu propio ritmo.</p>
+
+    <div class="steps">
+      <article class="step fade">
+        <div>
+          <span class="step-num">1</span>
+          <h3>Discovery Course</h3>
+          <p class="goal" data-es="Objetivo: sentirte cómodo y seguro controlando el kite." data-en="Goal: feel comfortable and safe controlling the kite.">Objetivo: sentirte cómodo y seguro controlando el kite.</p>
+          <ul data-es-list="Principios de seguridad|Ventana de viento y dirección del viento|Montaje y revisión del equipo|Sistemas de seguridad|Control básico del kite en tierra" data-en-list="Safety fundamentals|Wind window and direction|Equipment setup and inspection|Safety systems|Basic kite control on land"></ul>
+          <p class="dur" data-es="Duración estimada: 3 h" data-en="Estimated time: 3 h">Duración estimada: 3 h</p>
+        </div>
+        <div class="photo"><img src="imagenes/web/foto-02.webp" alt="Kite verde listo en la playa de El Cuyo" loading="lazy"></div>
+      </article>
+      <article class="step fade">
+        <div>
+          <span class="step-num">2</span>
+          <h3>Body Drag Course</h3>
+          <p class="goal" data-es="Objetivo: desarrollar control y confianza en el agua." data-en="Goal: build control and confidence in the water.">Objetivo: desarrollar control y confianza en el agua.</p>
+          <ul data-es-list="Control del kite dentro del agua|Técnicas de body drag|Recuperación de tabla|Relanzamiento del kite|Control de potencia|Navegación básica sin tabla" data-en-list="Kite control in the water|Body drag techniques|Board recovery|Kite relaunch|Power control|Basic navigation without a board"></ul>
+          <p class="dur" data-es="Duración estimada: 3 h" data-en="Estimated time: 3 h">Duración estimada: 3 h</p>
+        </div>
+        <div class="photo"><img src="imagenes/web/foto-03.webp" alt="Alumnas con tablas entrando al agua" loading="lazy"></div>
+      </article>
+      <article class="step fade">
+        <div>
+          <span class="step-num">3</span>
+          <h3>Water Start Course</h3>
+          <p class="goal" data-es="Objetivo: comenzar a rodar sobre la tabla de manera segura y controlada." data-en="Goal: start riding safely and in control.">Objetivo: comenzar a rodar sobre la tabla de manera segura y controlada.</p>
+          <ul data-es-list="Posicionamiento de la tabla|Técnica de salida desde el agua|Coordinación kite-tabla|Primeros recorridos|Control de velocidad y dirección" data-en-list="Board positioning|Water start technique|Kite and board coordination|First rides|Speed and direction control"></ul>
+          <p class="dur" data-es="El paso más emocionante de tu aprendizaje." data-en="The most exciting step of your learning.">El paso más emocionante de tu aprendizaje.</p>
+        </div>
+        <div class="photo"><img src="imagenes/web/foto-04.webp" alt="Rider sobre la tabla en una ola" loading="lazy"></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section class="wing" id="wing">
+  <div class="wrap wing-grid">
+    <div class="photo fade"><img src="imagenes/web/foto-05.webp" alt="Instructores con equipo de wing foil en la playa" loading="lazy"></div>
+    <div class="fade">
+      <span class="tag" data-es="Nuevo" data-en="New">Nuevo</span>
+      <h2 class="h2" data-es="Wing Foil" data-en="Wing Foil">Wing Foil</h2>
+      <p class="lead" data-es="Vuela sobre el agua con un ala de mano y una tabla con foil. Ideal si quieres empezar en aguas tranquilas y sentir la sensación de volar desde las primeras sesiones."
+         data-en="Fly over the water with a hand wing and a foil board. Ideal if you want to start in calm waters and feel the sensation of flight from your first sessions.">Vuela sobre el agua con un ala de mano y una tabla con foil. Ideal si quieres empezar en aguas tranquilas y sentir la sensación de volar desde las primeras sesiones.</p>
+      <ul data-es-list="Clases personalizadas|Equipo incluido|Instructores certificados" data-en-list="Personalized lessons|Equipment included|Certified instructors"></ul>
+      <a class="btn btn-dark" href="#" data-wa data-es="Pregunta por wing foil" data-en="Ask about wing foil">Pregunta por wing foil</a>
+    </div>
+  </div>
+</section>
+
+<section id="precio" class="price">
+  <div class="wrap">
+    <p class="eyebrow" style="color:var(--turq)" data-es="Precio" data-en="Price">Precio</p>
+    <h2 class="h2" data-es="Sin letra chica" data-en="No fine print">Sin letra chica</h2>
+    <div class="price-card fade">
+      <div class="amount">$1,500 <small style="font-size:.4em">MXN</small></div>
+      <div class="per" data-es="por hora" data-en="per hour">por hora</div>
+      <ul data-es-list="Pagas solo las horas que tomas|Equipo incluido|Clases privadas o semiprivadas|Instructores certificados|Pagos con tarjeta disponibles" data-en-list="Pay only for the hours you take|Equipment included|Private or semi-private lessons|Certified instructors|Card payments accepted"></ul>
+      <a class="btn btn-primary" href="#" data-wa data-es="Reservar mi sesión" data-en="Book my session">Reservar mi sesión</a>
+    </div>
+  </div>
+</section>
+
+<section id="galeria">
+  <div class="wrap">
+    <p class="eyebrow" data-es="Galería" data-en="Gallery">Galería</p>
+    <h2 class="h2" data-es="Así se vive en El Cuyo" data-en="This is life in El Cuyo">Así se vive en El Cuyo</h2>
+    <div class="gallery">
+      <div class="photo" data-lb><img src="imagenes/web/foto-06.webp" alt="Silueta en la playa al atardecer con un kite" loading="lazy"></div>
+      <div class="photo" data-lb><img src="imagenes/web/foto-07.webp" alt="Rider en la ola con el kite" loading="lazy"></div>
+      <div class="photo" data-lb><img src="imagenes/web/foto-08.webp" alt="Rider con el kite en el mar" loading="lazy"></div>
+      <div class="photo" data-lb><img src="imagenes/web/foto-09.webp" alt="Equipo colgado bajo las palmeras" loading="lazy"></div>
+      <div class="photo" data-lb><img src="imagenes/web/foto-10.webp" alt="Instructores con kites en la playa" loading="lazy"></div>
+      <div class="photo" data-lb><img src="imagenes/web/foto-11.webp" alt="Retrato en sepia de un instructor en la playa" loading="lazy"></div>
+      <div class="photo" data-lb><img src="imagenes/web/foto-12.webp" alt="Playeras de Ik Nah Kite School" loading="lazy"></div>
+      <div class="photo" data-lb><img src="imagenes/web/foto-13.webp" alt="Instructor explicando con el kite en la playa al atardecer" loading="lazy"></div>
+      <div class="photo" data-lb><img src="imagenes/web/foto-14.webp" alt="Rider haciendo un salto con el kite" loading="lazy"></div>
+      <div class="photo" data-lb><img src="imagenes/web/foto-15.webp" alt="Alumna preparando el equipo con el instructor en la arena" loading="lazy"></div>
+      <div class="photo" data-lb><img src="imagenes/web/foto-16.webp" alt="Instructor y alumna sonriendo en la playa" loading="lazy"></div>
+      <div class="photo" data-lb><img src="imagenes/web/foto-17.webp" alt="Instructor preparando el kite en la playa de El Cuyo" loading="lazy"></div>
+      <div class="photo" data-lb><img src="imagenes/web/foto-18.webp" alt="Silueta de instructor con kite en la playa" loading="lazy"></div>
+      <div class="photo" data-lb><img src="imagenes/web/foto-19.webp" alt="Instructor con kite y tabla caminando por la playa" loading="lazy"></div>
+      <div class="photo" data-lb><img src="imagenes/web/foto-20.webp" alt="Rider en la orilla con el kite en el viento" loading="lazy"></div>
+      <div class="photo" data-lb><img src="imagenes/web/foto-21.webp" alt="Instructores y alumnos caminando en el agua" loading="lazy"></div>
+      <div class="photo" data-lb><img src="imagenes/web/foto-22.webp" alt="Alumna rodando en el mar con el kite" loading="lazy"></div>
+      <div class="photo" data-lb><img src="imagenes/web/foto-23.webp" alt="Rider en el mar con el kite" loading="lazy"></div>
+      <div class="photo" data-lb><img src="imagenes/web/foto-24.webp" alt="Instructora ayudando a una alumna en el agua" loading="lazy"></div>
+      <div class="photo" data-lb><img src="imagenes/web/foto-25.webp" alt="Instructor enseñando a una alumna en la playa" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section id="instructores" style="background:#fff">
+  <div class="wrap inst-grid">
+    <div class="photo fade"><img src="imagenes/web/foto-10.webp" alt="Instructores de Ik Nah Kite School" loading="lazy"></div>
+    <div class="fade">
+      <p class="eyebrow" data-es="Instructores" data-en="Instructors">Instructores</p>
+      <h2 class="h2" data-es="Aprende con quien ya conoce el viento" data-en="Learn from people who know the wind">Aprende con quien ya conoce el viento</h2>
+      <div class="stats">
+        <div><strong>12</strong><span data-es="años de instructor" data-en="years as instructor">años de instructor</span></div>
+        <div><strong>14</strong><span data-es="años como rider" data-en="years as a rider">años como rider</span></div>
+        <div><strong>✔</strong><span data-es="instructores certificados" data-en="certified instructors">instructores certificados</span></div>
+      </div>
+      <p class="lead" data-es="Aprendizaje personalizado, atención cercana y una progresión enfocada en tu seguridad y confianza sobre el agua." data-en="Personalized learning, attentive coaching and progression focused on your safety and confidence on the water.">Aprendizaje personalizado, atención cercana y una progresión enfocada en tu seguridad y confianza sobre el agua.</p>
+    </div>
+  </div>
+</section>
+
+<section id="renta">
+  <div class="wrap">
+    <div class="rental-box fade">
+      <div>
+        <p class="eyebrow" data-es="Renta de equipo" data-en="Equipment rental">Renta de equipo</p>
+        <h2 class="h2" style="font-size:2.2rem" data-es="¿Ya sabes lo que haces?" data-en="Already know what you're doing?">¿Ya sabes lo que haces?</h2>
+        <p class="lead" data-es="Renta kites, tablas y wing foil para tus días libres en el agua." data-en="Rent kites, boards and wing foil for your free days on the water.">Renta kites, tablas y wing foil para tus días libres en el agua.</p>
+        <a class="btn btn-primary" style="margin-top:20px" href="#" data-wa data-es="Consultar renta" data-en="Ask about rental">Consultar renta</a>
+      </div>
+      <div class="photo"><img src="imagenes/web/foto-09.webp" alt="Equipo de kitesurf para renta" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section id="ubicacion">
+  <div class="wrap cuyo-grid">
+    <div class="photo fade"><img src="imagenes/web/foto-06.webp" alt="Atardecer en la playa de El Cuyo" loading="lazy"></div>
+    <div class="fade">
+      <p class="eyebrow" data-es="Por qué El Cuyo" data-en="Why El Cuyo">Por qué El Cuyo</p>
+      <h2 class="h2" data-es="El lugar ideal para aprender" data-en="The ideal place to learn">El lugar ideal para aprender</h2>
+      <div class="cuyo-points">
+        <div><strong data-es="Viento constante" data-en="Steady wind">Viento constante</strong><br><span data-es="Perfecto para practicar cada día." data-en="Perfect for practicing every day.">Perfecto para practicar cada día.</span></div>
+        <div><strong data-es="Aguas poco profundas" data-en="Shallow waters">Aguas poco profundas</strong><br><span data-es="Turquesas y tranquilas para empezar sin miedo." data-en="Turquoise and calm to start without fear.">Turquesas y tranquilas para empezar sin miedo.</span></div>
+        <div><strong data-es="Ambiente de pueblo" data-en="Village vibe">Ambiente de pueblo</strong><br><span data-es="Tranquilo, auténtico y a pasos del mar." data-en="Quiet, authentic and steps from the sea.">Tranquilo, auténtico y a pasos del mar.</span></div>
+        <div><strong data-es="Escuela móvil" data-en="Mobile school">Escuela móvil</strong><br><span data-es="Nos acercamos a cualquier punto de El Cuyo. Tú eliges el lugar de tu clase." data-en="We come to any spot in El Cuyo. You choose where your lesson takes place.">Nos acercamos a cualquier punto de El Cuyo. Tú eliges el lugar de tu clase.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="quienes" style="background:var(--arena)">
+  <div class="wrap" style="max-width:780px;text-align:center">
+    <p class="eyebrow" data-es="Quiénes somos" data-en="About us">Quiénes somos</p>
+    <h2 class="h2" data-es="La casa del viento" data-en="The house of the wind">La casa del viento</h2>
+    <p class="lead" style="margin:0 auto 18px;max-width:none" data-es="<strong>Ik</strong> significa viento y <strong>nah</strong> significa casa en maya. Ik Nah es la casa del viento: un lugar para aprender a sentirlo, dominarlo y disfrutarlo sobre el agua de El Cuyo." data-en="<strong>Ik</strong> means wind and <strong>nah</strong> means house in Maya. Ik Nah is the house of the wind: a place to learn to feel it, master it and enjoy it on the water of El Cuyo.">
+      <strong>Ik</strong> significa viento y <strong>nah</strong> significa casa en maya. Ik Nah es la casa del viento: un lugar para aprender a sentirlo, dominarlo y disfrutarlo sobre el agua de El Cuyo.</p>
+    <p class="lead" style="margin:0 auto 18px;max-width:none" data-es="Enseñamos paso a paso: primero aprendes a controlar el kite en tierra, luego en el agua y al final sales a rodar sobre la tabla. Cada alumno avanza a su ritmo, con instructores certificados y equipo incluido." data-en="We teach step by step: first you learn to control the kite on land, then in the water, and finally you ride the board. Each student progresses at their own pace, with certified instructors and equipment included.">Enseñamos paso a paso: primero aprendes a controlar el kite en tierra, luego en el agua y al final sales a rodar sobre la tabla. Cada alumno avanza a su ritmo, con instructores certificados y equipo incluido.</p>
+    <p class="lead" style="margin:0 auto;max-width:none" data-es="Somos una escuela de El Cuyo, para quienes vienen de visita y para quienes quieren aprender en su propio pueblo." data-en="We are a school from El Cuyo, for those visiting and for those who want to learn in their own town.">Somos una escuela de El Cuyo, para quienes vienen de visita y para quienes quieren aprender en su propio pueblo.</p>
+  </div>
+</section>
+<section style="padding-top:0">
+  <div class="wrap">
+    <p class="eyebrow" style="text-align:center" data-es="Preguntas frecuentes" data-en="FAQ">Preguntas frecuentes</p>
+    <h2 class="h2" style="text-align:center" data-es="Lo que más nos preguntan" data-en="What people ask us most">Lo que más nos preguntan</h2>
+    <div class="faq">
+      <details><summary data-es="¿Necesito experiencia previa?" data-en="Do I need experience?">¿Necesito experiencia previa?</summary><p data-es="No. Empiezas desde el Discovery Course y avanzas a tu ritmo." data-en="No. You start with the Discovery Course and progress at your own pace.">No. Empiezas desde el Discovery Course y avanzas a tu ritmo.</p></details>
+      <details><summary data-es="¿Qué debo llevar?" data-en="What should I bring?">¿Qué debo llevar?</summary><p data-es="Ropa de baño, protector solar, gorra y agua. El equipo va incluido en tus clases." data-en="Swimwear, sunscreen, a cap and water. Equipment is included in your lessons.">Ropa de baño, protector solar, gorra y agua. El equipo va incluido en tus clases.</p></details>
+      <details><summary data-es="¿Es seguro?" data-en="Is it safe?">¿Es seguro?</summary><p data-es="Sí. Las clases incluyen principios de seguridad, sistemas de liberación y supervisión de instructores certificados." data-en="Yes. Lessons include safety fundamentals, release systems and supervision by certified instructors.">Sí. Las clases incluyen principios de seguridad, sistemas de liberación y supervisión de instructores certificados.</p></details>
+      <details><summary data-es="¿Cuál es la mejor época?" data-en="When is the best time?">¿Cuál es la mejor época?</summary><p data-es="El viento es constante en gran parte del año. Consúltanos para la mejor fecha según tu visita." data-en="Wind is steady for much of the year. Ask us for the best date for your visit.">El viento es constante en gran parte del año. Consúltanos para la mejor fecha según tu visita.</p></details>
+      <details><summary data-es="¿Cómo pago?" data-en="How do I pay?">¿Cómo pago?</summary><p data-es="Puedes pagar con tarjeta. Solo pagas las horas que tomas." data-en="You can pay by card. You only pay for the hours you take.">Puedes pagar con tarjeta. Solo pagas las horas que tomas.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- Sección de experiencias adicionales reservada: publicar cuando se confirmen precio y duración. -->
+
+<section class="contact" id="contacto">
+  <div class="wrap contact-grid">
+    <div>
+      <p class="eyebrow" style="color:var(--turq)" data-es="Contacto" data-en="Contact">Contacto</p>
+      <h2 class="h2" data-es="Reserva tu sesión" data-en="Book your session">Reserva tu sesión</h2>
+      <p class="lead" style="color:#e6eef1" data-es="Completa el formulario y te escribimos por WhatsApp para confirmar tu horario." data-en="Fill out the form and we'll reply on WhatsApp to confirm your time.">Completa el formulario y te escribimos por WhatsApp para confirmar tu horario.</p>
+      <div class="mobile-note"><span class="kite-mark" aria-hidden="true">🪁</span><div><strong data-es="Una escuela que va hacia ti" data-en="A school that comes to you">Una escuela que va hacia ti</strong><small data-es="Somos una escuela móvil. Nos encontramos en tu alojamiento o en el punto de kite que acordemos en El Cuyo. No necesitas desplazarte a una sede fija." data-en="We are a mobile school. We meet you at your accommodation or at an agreed kite spot in El Cuyo. There is no fixed school location.">Somos una escuela móvil. Nos encontramos en tu alojamiento o en el punto de kite que acordemos en El Cuyo. No necesitas desplazarte a una sede fija.</small></div></div>
+    </div>
+    <form id="form">
+      <label><span data-es="Nombre" data-en="Name">Nombre</span><input name="nombre" required autocomplete="name"></label>
+      <label><span data-es="Fecha preferida" data-en="Preferred date">Fecha preferida</span><input type="date" name="fecha" required></label>
+      <label><span data-es="Nivel" data-en="Level">Nivel</span>
+        <select name="nivel">
+          <option data-es="Nunca he practicado" data-en="Never tried it">Nunca he practicado</option>
+          <option data-es="Principiante con algo de práctica" data-en="Beginner with some practice">Principiante con algo de práctica</option>
+          <option data-es="Ya sé rodar" data-en="I can already ride">Ya sé rodar</option>
+          <option data-es="Quiero wing foil" data-en="I want wing foil">Quiero wing foil</option>
+        </select>
+      </label>
+      <label><span data-es="Número de personas" data-en="Number of people">Número de personas</span><input type="number" name="personas" min="1" max="10" value="1" required></label>
+      <button class="btn btn-primary" type="submit" data-es="Enviar por WhatsApp" data-en="Send via WhatsApp">Enviar por WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <img src="imagenes/logos/logo-blanco.png" alt="Ik Nah Kite School"><strong class="footer-wordmark">IK NAH · KITE SCHOOL</strong>
+      <div>El Cuyo, Yucatán, México</div>
+      <div class="socials">
+        <a href="https://www.instagram.com/iknah_kite_school__tours" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+        <a href="https://vm.tiktok.com/ZS958NMtt4qVo-gHKQo/" target="_blank" rel="noopener" aria-label="TikTok">TikTok</a>
+      </div>
+    </div>
+    <div>
+      <div>Tel: 986 123 2465</div>
+      <div>Email: <a href="mailto:13kitesurf@gmail.com">13kitesurf@gmail.com</a></div>
+      <div style="margin-top:12px"><a href="#" data-es="Aviso de privacidad" data-en="Privacy notice">Aviso de privacidad</a></div>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="#" data-wa aria-label="WhatsApp">💬 <span data-es="WhatsApp" data-en="WhatsApp">WhatsApp</span></a>
+
+<div class="lightbox" id="lb" role="dialog" aria-modal="true"><button id="lbClose" aria-label="Cerrar">×</button><img id="lbImg" alt=""></div>
+
+<script>
+// ===== CONFIGURACIÓN: reemplaza el número por el de WhatsApp de la escuela (con código de país, sin +) =====
+const WA_NUMBER = "5219861232465";
+
+// Medios: fallback elegante mientras se integran las fotografías originales.
+document.querySelectorAll('img').forEach(img => {
+  img.addEventListener('error', () => {
+    img.style.display = 'none';
+    const parent = img.closest('.photo') || img.parentElement;
+    if (parent) parent.classList.add('image-missing');
+    if (img.closest('.logo')) img.closest('.logo').classList.add('no-image');
+    if (img.closest('footer')) img.closest('footer .wrap > div')?.classList.add('brand-missing');
+  }, { once: true });
+});
+const hero = document.querySelector('.hero-bg');
+if (hero) {
+  const probe = new Image();
+  probe.onerror = () => hero.classList.add('image-missing');
+  probe.src = 'imagenes/web/foto-01.webp';
+}
+
+// Header al hacer scroll
+const header = document.querySelector('header');
+addEventListener('scroll', () => header.classList.toggle('scrolled', scrollY > 40), {passive:true});
+
+// Menú móvil
+document.getElementById('burger').onclick = () => document.getElementById('menu').classList.toggle('open');
+document.querySelectorAll('#menu a').forEach(a => a.onclick = () => document.getElementById('menu').classList.remove('open'));
+
+// Listas desde atributos data
+document.querySelectorAll('ul[data-es-list]').forEach(ul => {
+  ul.dataset.current = 'es';
+  ul.innerHTML = ul.dataset.esList.split('|').map(t => `<li>${t}</li>`).join('');
+});
+function renderLists(lang){
+  document.querySelectorAll('ul[data-es-list]').forEach(ul => {
+    const items = (lang === 'en' ? ul.dataset.enList : ul.dataset.esList).split('|');
+    ul.innerHTML = items.map(t => `<li>${t}</li>`).join('');
+  });
+}
+
+// Idioma ES/EN
+let lang = 'es';
+document.getElementById('lang').onclick = () => {
+  lang = lang === 'es' ? 'en' : 'es';
+  document.documentElement.lang = lang;
+  document.getElementById('lang').textContent = lang === 'es' ? 'EN' : 'ES';
+  document.querySelectorAll('[data-es]').forEach(el => { el.innerHTML = el.dataset[lang]; });
+  renderLists(lang);
+  // opciones del select
+  document.querySelectorAll('option[data-es]').forEach(o => o.textContent = o.dataset[lang]);
+};
+
+// Enlaces a WhatsApp con mensaje prellenado
+function waLink(msg){ return `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`; }
+document.querySelectorAll('[data-wa]').forEach(a => a.href = waLink('Hola, quiero información sobre clases en Ik Nah Kite School.'));
+
+// Formulario -> WhatsApp
+document.getElementById('form').onsubmit = e => {
+  e.preventDefault();
+  const f = new FormData(e.target);
+  const msg = `Hola, quiero reservar una clase en Ik Nah Kite School.\nNombre: ${f.get('nombre')}\nFecha: ${f.get('fecha')}\nNivel: ${f.get('nivel')}\nPersonas: ${f.get('personas')}`;
+  window.open(waLink(msg), '_blank', 'noopener');
+};
+
+// Galería: lightbox
+document.querySelectorAll('[data-lb] img').forEach(img => {
+  img.parentElement.onclick = () => {
+    if (!img.complete || img.naturalWidth === 0) return;
+    document.getElementById('lbImg').src = img.src;
+    document.getElementById('lbImg').alt = img.alt;
+    document.getElementById('lb').classList.add('open');
+  };
+});
+const closeLb = () => document.getElementById('lb').classList.remove('open');
+document.getElementById('lbClose').onclick = closeLb;
+document.getElementById('lb').onclick = e => { if (e.target.id === 'lb') closeLb(); };
+addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+
+// Animaciones de entrada
+const io = new IntersectionObserver(entries => entries.forEach(en => {
+  if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+}), {threshold:.15});
+document.querySelectorAll('.fade').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
