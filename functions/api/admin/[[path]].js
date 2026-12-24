@@ -88,11 +88,38 @@ function cleanSite(input) {
   for (const key of fields) {
     if (typeof input?.[key] === "string") output[key] = input[key].trim().slice(0, key.includes("Description") ? 320 : 180);
   }
-  if (output.canonical && !/^https:\/\//i.test(output.canonical)) throw new Error("La URL canónica debe comenzar con https://");
+  if (output.canonical) { try { if (new URL(output.canonical).protocol !== "https:") throw new Error(); } catch { throw new Error("La URL canónica debe ser una dirección https:// válida."); } }
   if (output.phone && !/^\+?[0-9]{8,16}$/.test(output.phone.replace(/[\s()-]/g, ""))) throw new Error("Revisa el número de WhatsApp.");
   if (output.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(output.email)) throw new Error("Revisa el correo electrónico.");
   return output;
 }
+
+function escapeHtml(value) {
+  return String(value).replace(/[&<>"']/g, char => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char]);
+}
+function applySeo(html, site) {
+  if (site.seoTitle) html = html.replace(/<title>[\s\S]*?<\/title>/i, "<title>" + escapeHtml(site.seoTitle) + "</title>");
+  if (site.seoDescription) html = html.replace(/<meta name="description" content="[^"]*">/i, '<meta name="description" content="' + escapeHtml(site.seoDescription) + '">');
+  if (site.ogTitle) html = html.replace(/<meta property="og:title" content="[^"]*">/i, '<meta property="og:title" content="' + escapeHtml(site.ogTitle) + '">');
+  if (site.ogDescription) html = html.replace(/<meta property="og:description" content="[^"]*">/i, '<meta property="og:description" content="' + escapeHtml(site.ogDescription) + '">');
+  if (site.canonical) {
+    html = html.replace(/<link rel="canonical" href="[^"]*">/i, '<link rel="canonical" href="' + escapeHtml(site.canonical) + '">');
+    html = html.replace(/<meta property="og:url" content="[^"]*">/i, '<meta property="og:url" content="' + escapeHtml(site.canonical) + '">');
+  }
+  if (site.email || site.phone || site.canonical) {
+    html = html.replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/i, (match, raw) => {
+      try {
+        const schema = JSON.parse(raw);
+        if (site.email) schema.email = site.email;
+        if (site.phone) schema.telephone = "+" + site.phone.replace(/[^0-9]/g, "");
+        if (site.canonical) schema.url = site.canonical;
+        return '<script type="application/ld+json">' + JSON.stringify(schema).replace(/</g, "\\u003c") + "</script>";
+      } catch { return match; }
+    });
+  }
+  return html;
+}
+
 async function requireGitHub(env) {
   if (!env.GITHUB_TOKEN) throw new Error("Falta configurar el secreto GITHUB_TOKEN en Cloudflare Pages.");
 }
@@ -149,6 +176,8 @@ export async function onRequest(context) {
       await writeFile("assets/photos/gallery.json", JSON.stringify(gallery, null, 2) + "\n", "Admin: actualizar galería Ik Nah", env);
       await writeFile("content/overrides.json", JSON.stringify(overrides, null, 2) + "\n", "Admin: actualizar textos Ik Nah", env);
       await writeFile("content/site.json", JSON.stringify(site, null, 2) + "\n", "Admin: actualizar SEO y datos Ik Nah", env);
+      const homepage = await readFile("index.html", env, "");
+      if (homepage.content) await writeFile("index.html", applySeo(homepage.content, site), "Admin: actualizar metadatos SEO de Ik Nah", env);
       return json({ ok: true, message: "Cambios guardados en GitHub. Cloudflare Pages los publicará automáticamente." });
     }
     if (action === "photos" && request.method === "POST") {
