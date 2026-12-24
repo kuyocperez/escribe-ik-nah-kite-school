@@ -1,7 +1,7 @@
 [
   {
     "src": "assets/photos/iknah-01.webp",
-    "alt": "Alumna practicando el control de la cometa en la playa de El Cuyo."
+    "alt": "Alumna practicando kitesurf con su cometa en la playa de El Cuyo."
   },
   {
     "src": "assets/photos/iknah-02.webp",
@@ -9,18 +9,22 @@
   },
   {
     "src": "assets/photos/iknah-05.webp",
-    "alt": "Equipo y personas de Ik Nah Kite School en El Cuyo."
+    "alt": "Personas del equipo de Ik Nah Kite School reunidas junto al equipo."
   },
   {
-    "src": "assets/photos/iknah-07.webp",
-    "alt": "Kitesurfistas caminando en el mar de El Cuyo."
+    "src": "assets/photos/iknah-06.webp",
+    "alt": "Equipo de kitesurf preparado bajo las palmeras junto a la playa."
+  },
+  {
+    "src": "assets/photos/iknah-local-01.webp",
+    "alt": "Dos personas practicando el control de la cometa en aguas poco profundas."
   },
   {
     "src": "assets/photos/iknah-local-02.webp",
-    "alt": "Instructor y alumno saliendo del agua después de una sesión de kitesurf."
+    "alt": "Instructor y alumno caminando en el agua después de una sesión."
   },
   {
-    "src": "assets/photos/memo-instructor-walking.webp",
-    "alt": "Instructor de Ik Nah caminando en el agua con su equipo de kitesurf."
+    "src": "assets/photos/iknah-local-03.webp",
+    "alt": "Instructor acompañando de cerca a un alumno durante la práctica."
   }
 ]
