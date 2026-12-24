@@ -129,5 +129,57 @@ let lang='es';
 })();
 document.getElementById('lang').addEventListener('click',()=>{lang=lang==='es'?'en':'es';document.documentElement.lang=lang;document.getElementById('lang').textContent=lang==='es'?'EN':'ES';document.querySelectorAll('[data-es]').forEach(el=>{const value=el.getAttribute('data-'+lang);if(value!==null)el.innerHTML=value;});});
 </script>
+<script>
+(async()=>{
+  const safeMarkup=value=>{
+    const template=document.createElement('template');
+    template.innerHTML=String(value);
+    const allowed=new Set(['BR','EM','STRONG','SPAN']);
+    const clean=node=>{
+      [...node.childNodes].forEach(child=>{
+        if(child.nodeType===1){
+          if(!allowed.has(child.tagName)){child.replaceWith(...child.childNodes);return;}
+          [...child.attributes].forEach(attr=>child.removeAttribute(attr.name));
+          clean(child);
+        }
+      });
+    };
+    clean(template.content);
+    return template.innerHTML;
+  };
+  try{
+    const [contentResponse,siteResponse]=await Promise.all([
+      fetch('/content/overrides.json',{cache:'no-cache'}),
+      fetch('/content/site.json',{cache:'no-cache'})
+    ]);
+    if(contentResponse.ok){
+      const overrides=await contentResponse.json();
+      const nodes=[...document.querySelectorAll('[data-es]')];
+      for(const [key,value] of Object.entries(overrides||{})){
+        const node=nodes[Number(key)];
+        if(!node||!value)continue;
+        if(typeof value.es==='string')node.setAttribute('data-es',safeMarkup(value.es));
+        if(typeof value.en==='string')node.setAttribute('data-en',safeMarkup(value.en));
+        const language=document.documentElement.lang==='en'?'en':'es';
+        node.innerHTML=safeMarkup(node.getAttribute('data-'+language)||'');
+      }
+    }
+    if(siteResponse.ok){
+      const site=await siteResponse.json();
+      if(site.seoTitle){document.title=site.seoTitle;const og=document.querySelector('meta[property="og:title"]');if(og)og.content=site.ogTitle||site.seoTitle;}
+      if(site.seoDescription){const meta=document.querySelector('meta[name="description"]');if(meta)meta.content=site.seoDescription;}
+      if(site.ogDescription){const ogd=document.querySelector('meta[property="og:description"]');if(ogd)ogd.content=site.ogDescription;}
+      if(site.canonical){const canonical=document.querySelector('link[rel="canonical"]');if(canonical)canonical.href=site.canonical;const ogurl=document.querySelector('meta[property="og:url"]');if(ogurl)ogurl.content=site.canonical;}
+      if(site.phone){
+        const phone=site.phone.replace(/[^0-9]/g,'');
+        document.querySelectorAll('a[href^="https://wa.me/"]').forEach(link=>{const u=new URL(link.href);u.pathname='/'+phone;link.href=u.toString();});
+      }
+      if(site.email)document.querySelectorAll('a[href^="mailto:"]').forEach(link=>link.href='mailto:'+site.email);
+      const schema=document.querySelector('script[type="application/ld+json"]');
+      if(schema){try{const data=JSON.parse(schema.textContent);if(site.phone)data.telephone='+'+site.phone.replace(/[^0-9]/g,'');if(site.email)data.email=site.email;if(site.canonical)data.url=site.canonical;schema.textContent=JSON.stringify(data);}catch{}}
+    }
+  }catch(error){console.warn('No se pudieron aplicar los ajustes editables; se conserva el contenido original.',error);}
+})();
+</script>
 </body>
 </html>
