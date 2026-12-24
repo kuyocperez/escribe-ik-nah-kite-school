@@ -173,17 +173,18 @@ export async function onRequest(context) {
       if (!originAllowed(request)) return json({ error: "Origen no permitido." }, 403);
       const input = await request.json();
       const path = String(input.src || "");
-      if (!/^assets\/photos\/admin-[a-z0-9-]+\.webp$/.test(path)) return json({ error: "Solo se pueden eliminar fotografías subidas desde el administrador." }, 400);
-      const [galleryFile, photo] = await Promise.all([
-        readFile("assets/photos/gallery.json", env, "[]"),
-        github("/repos/" + OWNER + "/" + REPO + "/contents/" + path + "?ref=" + BRANCH, env)
-      ]);
-      const gallery = JSON.parse(galleryFile.content).filter(item => item.src !== path);
-      await writeFile("assets/photos/gallery.json", JSON.stringify(gallery, null, 2) + "\n", "Admin: quitar fotografía de galería Ik Nah", env);
-      await github("/repos/" + OWNER + "/" + REPO + "/contents/" + path, env, {
-        method: "DELETE", headers: { "content-type": "application/json" },
-        body: JSON.stringify({ message: "Admin: eliminar fotografía Ik Nah", sha: photo.sha, branch: BRANCH })
-      });
+      if (!/^assets\\/photos\\/[a-zA-Z0-9._-]+\\.webp$/.test(path)) return json({ error: "La ruta de fotografía no es válida." }, 400);
+      const galleryFile = await readFile("assets/photos/gallery.json", env, "[]");
+      const gallery = JSON.parse(galleryFile.content);
+      if (!gallery.some(item => item.src === path)) return json({ error: "La fotografía ya no está en la galería." }, 404);
+      await writeFile("assets/photos/gallery.json", JSON.stringify(gallery.filter(item => item.src !== path), null, 2) + "\\n", "Admin: quitar fotografía de galería Ik Nah", env);
+      if (path.split("/").pop().startsWith("admin-")) {
+        const photo = await github("/repos/" + OWNER + "/" + REPO + "/contents/" + path + "?ref=" + BRANCH, env);
+        await github("/repos/" + OWNER + "/" + REPO + "/contents/" + path, env, {
+          method: "DELETE", headers: { "content-type": "application/json" },
+          body: JSON.stringify({ message: "Admin: eliminar fotografía Ik Nah", sha: photo.sha, branch: BRANCH })
+        });
+      }
       return json({ ok: true });
     }
     return json({ error: "Ruta no encontrada." }, 404);
