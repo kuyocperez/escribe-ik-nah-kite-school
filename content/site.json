@@ -5,5 +5,15 @@
   "ogDescription": "Clases personalizadas de kitesurf y wing foil en El Cuyo, Yucatán.",
   "canonical": "https://iknah-kite-school.pages.dev/",
   "phone": "5219861232465",
-  "email": "13kitesurf@gmail.com"
+  "email": "13kitesurf@gmail.com",
+  "course1Title": "Discovery Course",
+  "course1Price": "$1,500 MXN / hora",
+  "course2Title": "Body Drag Course",
+  "course2Price": "$1,500 MXN / hora",
+  "course3Title": "Water Start Course",
+  "course3Price": "$1,500 MXN / hora",
+  "heroPhoto": "assets/photos/iknah-03.webp",
+  "experiencePhoto": "assets/photos/iknah-student-kite.webp",
+  "mobilePhoto": "assets/photos/iknah-07.webp",
+  "instructorPhoto": "assets/photos/memo-instructor-walking.webp"
 }
