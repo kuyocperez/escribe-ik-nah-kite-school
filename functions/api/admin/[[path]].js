@@ -83,12 +83,15 @@ async function writeFile(path, content, message, env) {
   });
 }
 function cleanSite(input) {
-  const fields = ["seoTitle","seoDescription","ogTitle","ogDescription","canonical","phone","email"];
+  const fields = ["seoTitle","seoDescription","ogTitle","ogDescription","canonical","phone","email","course1Title","course1Price","course2Title","course2Price","course3Title","course3Price","heroPhoto","experiencePhoto","mobilePhoto","instructorPhoto"];
   const output = {};
   for (const key of fields) {
-    if (typeof input?.[key] === "string") output[key] = input[key].trim().slice(0, key.includes("Description") ? 320 : 180);
+    if (typeof input?.[key] === "string") output[key] = input[key].trim().slice(0, key.includes("Description") ? 320 : (key.includes("Price") || key.includes("Title")) ? 180 : 180);
   }
   if (output.canonical) { try { if (new URL(output.canonical).protocol !== "https:") throw new Error(); } catch { throw new Error("La URL canónica debe ser una dirección https:// válida."); } }
+  for (const key of ["heroPhoto","experiencePhoto","mobilePhoto","instructorPhoto"]) {
+    if (output[key] && !/^assets\/photos\/[a-zA-Z0-9._-]+\.webp$/.test(output[key])) throw new Error("La ruta de fotografía seleccionada no es válida.");
+  }
   if (output.phone && !/^\+?[0-9]{8,16}$/.test(output.phone.replace(/[\s()-]/g, ""))) throw new Error("Revisa el número de WhatsApp.");
   if (output.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(output.email)) throw new Error("Revisa el correo electrónico.");
   return output;
@@ -105,6 +108,19 @@ function applySeo(html, site) {
   if (site.canonical) {
     html = html.replace(/<link rel="canonical" href="[^"]*">/i, '<link rel="canonical" href="' + escapeHtml(site.canonical) + '">');
     html = html.replace(/<meta property="og:url" content="[^"]*">/i, '<meta property="og:url" content="' + escapeHtml(site.canonical) + '">');
+  }
+  for (const key of ["course1Title","course2Title","course3Title"]) {
+    if (site[key]) {
+      const tag = key === "course1Title" ? "h3" : "h3";
+      const pattern = new RegExp("(<" + tag + " data-admin-field=\"" + key + "\">)[\\s\\S]*?(<\\/" + tag + ">)", "i");
+      html = html.replace(pattern, "$1" + escapeHtml(site[key]) + "$2");
+    }
+  }
+  for (const key of ["course1Price","course2Price","course3Price"]) {
+    if (site[key]) {
+      const pattern = new RegExp("(<b data-admin-field=\"" + key + "\">)[\\s\\S]*?(<\\/b>)", "i");
+      html = html.replace(pattern, "$1" + escapeHtml(site[key]) + "$2");
+    }
   }
   if (site.email || site.phone || site.canonical) {
     html = html.replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/i, (match, raw) => {
