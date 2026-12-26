@@ -400,6 +400,163 @@ footer{padding:34px 0;background:#061923}
   filter:none !important;
 }
 
+
+/* Responsive system — phone, tablet and desktop */
+html{width:100%;overflow-x:clip;scroll-padding-top:88px}
+body{width:100%;min-width:320px;overflow-x:clip}
+img,svg{max-width:100%}
+.wrap{width:min(1200px,calc(100% - 64px))}
+.featuregrid,.placegrid{width:min(1120px,calc(100% - 64px))}
+section{scroll-margin-top:84px}
+button,a{touch-action:manipulation}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--orange);outline-offset:4px}
+.hero{background-attachment:scroll}
+.photo-gallery img{display:block}
+.course,.review-card,.pricebox,.featurevisual,.photo-gallery figure{min-width:0}
+.course-details summary{min-height:44px;display:flex;align-items:center}
+.faq-list summary{min-height:60px;display:flex;align-items:center}
+.navright{flex-shrink:0}
+.navlinks{min-width:0}
+@media (min-width:1200px){
+ .hero{min-height:min(900px,96svh)}
+ .wrap{width:min(1200px,calc(100% - 80px))}
+ .featuregrid,.placegrid{width:min(1120px,calc(100% - 80px))}
+ .courses{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .review-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (min-width:761px) and (max-width:1100px){
+ .wrap{width:calc(100% - 56px)}
+ .featuregrid,.placegrid{width:calc(100% - 56px);gap:32px}
+ header{padding-top:4px}
+ .nav{height:78px}
+ .brand-logo{width:132px;max-height:56px}
+ .navlinks{gap:12px;font-size:10px}
+ .navright{gap:8px}
+ .navcta{padding:11px 13px;font-size:10px;min-height:44px}
+ .lang{padding:8px 10px}
+ .hero{min-height: min(760px,88svh);padding:150px 0 82px;background-position:58% center}
+ h1{font-size:clamp(58px,7.2vw,82px)}
+ section{padding:82px 0}
+ .courses{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+ .course{min-height:320px;padding:26px}
+ .featurevisual{min-height:360px}
+ #instructor .featurevisual{min-height:380px}
+ #movil .featurevisual{min-height:360px}
+ .photo-gallery{grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:clamp(125px,17vw,180px);gap:12px}
+ .photo-gallery figure:nth-child(1){grid-column:span 4;grid-row:span 2}
+ .photo-gallery figure:nth-child(2),.photo-gallery figure:nth-child(3){grid-column:span 2;grid-row:span 1}
+ .photo-gallery figure:nth-child(n+4){grid-column:span 3;grid-row:span 1}
+ .review-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .pricebox{gap:24px}
+ .price{font-size:clamp(32px,4vw,42px)}
+ .foot{flex-wrap:wrap}
+}
+@media (max-width:980px){
+ .navlinks{display:none}
+ .menu-toggle{display:flex;width:42px;height:42px;border:1px solid #ffffff80;border-radius:50%;background:#ffffff12;color:#fff;align-items:center;justify-content:center;flex-direction:column;gap:5px;cursor:pointer}
+ .menu-toggle span{display:block;width:17px;height:1.5px;background:#fff;border-radius:2px}
+ .mobile-menu:not([hidden]){display:grid;position:absolute;top:calc(100% - 1px);left:22px;right:22px;padding:12px;background:rgba(7,27,39,.98);border:1px solid #ffffff28;border-radius:18px;box-shadow:0 22px 50px #06172266;backdrop-filter:blur(18px);z-index:30}
+ .mobile-menu a{min-height:48px;display:flex;align-items:center;padding:12px 14px;color:#fff;font-size:14px;font-weight:600;border-radius:10px}
+}
+@media (max-width:760px){
+ html{scroll-padding-top:72px}
+ .wrap,.featuregrid,.placegrid{width:calc(100% - 36px)}
+ header{padding-top:0}
+ .nav{height:72px}
+ .brand-logo{width:116px;max-height:50px}
+ .navright{gap:8px}
+ .navcta{min-height:42px;padding:10px 12px;font-size:10px}
+ .lang{padding:8px 10px;min-height:38px}
+ .menu-toggle{width:40px;height:40px}
+ .mobile-menu:not([hidden]){left:18px;right:18px}
+ .hero{min-height: min(740px,92svh);padding:132px 0 64px;background-position:60% center}
+ .hero:before{background:linear-gradient(90deg,rgba(3,20,30,.82),rgba(3,20,30,.48)),linear-gradient(0deg,rgba(3,20,30,.4),transparent 62%)}
+ .hero:after{right:-70px;bottom:8%;width:180px;opacity:.55}
+ .hero-content{max-width:100%}
+ h1{font-size:clamp(48px,11.5vw,72px);line-height:.94;margin:22px 0}
+ .hero-copy{font-size:15px;line-height:1.72;max-width:38rem}
+ .hero-actions{display:grid;grid-template-columns:1fr;gap:10px;margin-top:24px}
+ .hero-actions .btn,.hero-actions .btn-ghost{width:100%;min-height:50px;justify-content:center;padding:14px 18px}
+ .hero-note{font-size:9px;line-height:1.7;letter-spacing:.12em;margin-top:22px}
+ .trust{padding:22px 0}
+ .trustgrid{grid-template-columns:1fr;gap:14px}
+ .trustitem{padding:0;justify-content:flex-start}
+ section{padding:66px 0}
+ .section-head{margin-bottom:28px}
+ h2{font-size:clamp(35px,8vw,48px);line-height:1.06}
+ .lead{font-size:15px;line-height:1.75;margin-top:15px}
+ .courses{grid-template-columns:1fr;gap:13px}
+ .course{padding:23px;border-radius:20px}
+ .course h3{font-size:23px;margin:18px 0 10px}
+ .course p{font-size:14px;line-height:1.7}
+ .course-price b{font-size:22px}
+ .featuregrid,.placegrid{grid-template-columns:1fr;gap:25px}
+ .featurevisual{min-height:0!important;aspect-ratio:4/3;border-radius:20px}
+ #instructor .featurevisual{aspect-ratio:4/4.5;background-position:center 35%!important}
+ #movil .featurevisual{aspect-ratio:4/3}
+ .featureword{left:20px;bottom:20px}
+ .photo-gallery{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:clamp(125px,39vw,205px);gap:9px}
+ .photo-gallery figure:nth-child(1){grid-column:span 2;grid-row:span 1}
+ .photo-gallery figure:nth-child(2),.photo-gallery figure:nth-child(3){grid-column:span 1;grid-row:span 1}
+ .photo-gallery figure:nth-child(n+4){grid-column:span 1;grid-row:span 1}
+ .photo-gallery figure{border-radius:13px}
+ .pricebox{display:block;padding:25px 22px;border-radius:21px}
+ .pricebox h2{font-size:clamp(30px,7vw,40px)}
+ .pricebox p{font-size:14px;line-height:1.7}
+ .price{font-size:36px;white-space:normal;margin-top:18px}
+ .price small{text-align:left}
+ .contactgrid{display:grid;grid-template-columns:1fr;gap:12px}
+ .contactgrid .btn{width:100%;margin-top:8px}
+ .review-grid{grid-template-columns:1fr;gap:12px}
+ .review-card{padding:22px;min-height:0}
+ .review-card p{font-size:16px;margin:15px 0 18px}
+ .faq-list summary{font-size:14px;line-height:1.5;padding:17px 36px 17px 0;min-height:58px}
+ .faq-list details p{font-size:13px;line-height:1.7;padding-right:8px}
+ .faq-cta{display:grid;grid-template-columns:1fr;gap:14px}
+ .faq-cta .btn{width:100%;text-align:center}
+ .foot{display:grid;grid-template-columns:1fr;gap:13px}
+ .foot-legal,.social{display:flex;flex-wrap:wrap;gap:12px 16px}
+ .foot-legal a,.social a{min-height:32px;display:inline-flex;align-items:center}
+ .whatsapp-float{right:12px;bottom:max(12px,env(safe-area-inset-bottom));padding:11px 14px;gap:8px;font-size:10px}
+}
+@media (max-width:390px){
+ .wrap,.featuregrid,.placegrid{width:calc(100% - 28px)}
+ .brand-logo{width:100px}
+ .navcta{font-size:9px;padding:9px 10px}
+ .navright{gap:6px}
+ .lang{padding:7px 8px}
+ .menu-toggle{width:37px;height:37px}
+ .hero{min-height:690px;padding-top:122px}
+ h1{font-size:clamp(45px,11.2vw,56px)}
+ .eyebrow{font-size:9px;letter-spacing:.18em}
+ .hero-copy{font-size:14px}
+ .hero-note{font-size:8px;letter-spacing:.09em}
+ .photo-gallery{grid-auto-rows:clamp(115px,38vw,160px)}
+ .whatsapp-float{right:9px;bottom:max(9px,env(safe-area-inset-bottom));padding:10px 12px}
+ .whatsapp-float span:last-child{font-size:9px}
+}
+@media (max-width:340px){
+ .navcta{display:none}
+ .hero{min-height:650px}
+ .hero-actions{gap:8px}
+ .trustitem span{font-size:10px}
+}
+@media (min-width:761px) and (max-width:980px){
+ .wrap{width:calc(100% - 48px)}
+ .featuregrid,.placegrid{width:calc(100% - 48px)}
+ .nav{height:76px}
+ .brand-logo{width:130px}
+ .hero{min-height: min(760px,90svh);padding-top:145px}
+ .hero-content{max-width:640px}
+ h1{font-size:clamp(60px,8vw,82px)}
+ .courses{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .review-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (prefers-reduced-motion:reduce){
+ .hero-content{animation:none}
+ .course,.review-card,.navlinks a:after,.menu-toggle span,.whatsapp-float{transition:none;animation:none}
+}
+
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SportsActivityLocation","name":"Ik Nah Kite School","url":"https://iknah-kite-school.pages.dev/","email":"13kitesurf@gmail.com","telephone":"+5219861232465","address":{"@type":"PostalAddress","addressLocality":"El Cuyo","addressRegion":"Yucatán","addressCountry":"MX"}}</script>
 </head>
