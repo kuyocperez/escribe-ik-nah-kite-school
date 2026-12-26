@@ -82,11 +82,138 @@ footer .social a,footer .foot-legal a{transition:color .2s ease,opacity .2s ease
 .featurevisual{background-size:cover!important;background-repeat:no-repeat!important;background-position:center!important;background-color:#e6eeea}
 .wing-visual--text{background:linear-gradient(145deg,#0b2b3a 0%,#14576a 58%,#2c8b8a 100%);min-height:470px}.wing-visual--text .featureword{display:block;left:32px;bottom:30px;font-size:clamp(48px,7vw,86px);letter-spacing:.08em;color:#d9efeb;text-shadow:0 8px 30px #061e2b66}
 .photo-gallery img{width:100%;height:auto;object-fit:contain;image-rendering:auto}
+
+/* Premium finish — responsive navigation, rhythm and image-led layout */
+:root{--navy:#102b3a;--deep:#071b27;--sand:#f7f6f1;--orange:#ef7950;--muted:#60727a;--line:#dce6e1;--radius:24px}
+body{font-family:"DM Sans",sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.wrap{width:min(1200px,calc(100% - 64px))}
+header{position:absolute}
+.nav{height:92px}
+.brand-logo{width:156px;max-height:66px}
+.navlinks{gap:clamp(14px,2vw,28px);font-size:12px}
+.navlinks a{white-space:nowrap}
+.navright{gap:12px}
+.navcta{padding:14px 20px}
+.hero{min-height:min(850px,94svh);background-position:center 46%;padding-top:170px}
+.hero:before{background:linear-gradient(90deg,rgba(4,20,30,.78) 0%,rgba(4,20,30,.48) 48%,rgba(4,20,30,.08) 100%),linear-gradient(0deg,rgba(4,20,30,.32),transparent 52%)}
+.hero-content{max-width:720px}
+.eyebrow{font-size:10px;letter-spacing:.24em}
+h1{font-size:clamp(58px,7.5vw,100px);line-height:.94;letter-spacing:-.065em}
+.hero-copy{font-size:clamp(16px,1.5vw,18px);line-height:1.85;max-width:580px}
+.hero-note{font-size:10px;letter-spacing:.19em}
+.btn,.navcta,.btn-ghost{min-height:52px;padding:16px 23px}
+.btn{background:var(--orange)}
+.trust{padding:28px 0}
+.trustgrid{gap:28px}
+.trustitem{justify-content:flex-start;padding:0 10px}
+.trusticon{width:46px;height:46px}
+section{padding:clamp(76px,8vw,112px) 0}
+.section-head{max-width:720px;margin-bottom:48px}
+.kicker{font-size:10px;letter-spacing:.22em}
+h2{font-size:clamp(38px,4.6vw,62px);letter-spacing:-.06em}
+.lead{font-size:16px;line-height:1.9;max-width:660px}
+.courses{gap:20px;align-items:stretch}
+.course{padding:32px;min-height:320px;border-radius:24px;box-shadow:0 12px 38px rgba(16,43,58,.055)}
+.course h3{font-size:25px;letter-spacing:-.045em}
+.course p{font-size:14px;line-height:1.85}
+.course-price{border-radius:17px}
+.feature{overflow:hidden}
+.featuregrid,.placegrid{width:min(1120px,calc(100% - 64px));gap:clamp(36px,6vw,84px)}
+.featurevisual{min-height:500px;border-radius:26px;box-shadow:0 24px 60px rgba(16,43,58,.12)}
+#instructor .featurevisual{aspect-ratio:4/5;min-height:480px;background-position:center 35%!important}
+#movil .featurevisual{min-height:450px}
+.photo-gallery{columns:unset;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:clamp(110px,12vw,170px);gap:14px}
+.photo-gallery figure{display:block;min-width:0;width:100%;height:100%;margin:0;border-radius:20px;box-shadow:0 12px 34px rgba(16,43,58,.10)}
+.photo-gallery figure:nth-child(1){grid-column:span 7;grid-row:span 2}
+.photo-gallery figure:nth-child(2){grid-column:span 5;grid-row:span 1}
+.photo-gallery figure:nth-child(3){grid-column:span 5;grid-row:span 1}
+.photo-gallery figure:nth-child(n+4){grid-column:span 4;grid-row:span 1}
+.photo-gallery img{width:100%;height:100%;object-fit:cover;object-position:center}
+.gallery-note{margin-top:22px;letter-spacing:.12em;font-size:10px}
+.pricebox{padding:clamp(30px,5vw,54px);border-radius:30px}
+.pricebox h2{font-size:clamp(32px,4vw,44px)}
+.placequote{font-size:clamp(28px,3.2vw,40px);line-height:1.25}
+.contact{padding:clamp(72px,8vw,100px) 0}
+.contact h2{max-width:700px}
+.review-grid{gap:20px}
+.review-card{padding:30px;border-radius:22px}
+.faq-section{background:#eef4f0}
+.faq-list summary{font-size:16px;padding:24px 42px 24px 0}
+footer{padding:30px 0}
+.menu-toggle,.mobile-menu{display:none}
+@media(max-width:1050px){
+ .wrap{width:min(100% - 44px,900px)}
+ .navlinks{gap:14px;font-size:11px}
+ .brand-logo{width:132px}
+ .navcta{font-size:11px;padding:12px 15px}
+ .featuregrid,.placegrid{width:min(900px,calc(100% - 44px));gap:36px}
+}
+@media(max-width:800px){
+ .wrap{width:calc(100% - 38px)}
+ .nav{height:76px}
+ .brand-logo{width:126px;max-height:54px}
+ .navlinks{display:none}
+ .navright{gap:8px}
+ .navcta{padding:11px 13px;min-height:42px;font-size:10px}
+ .menu-toggle{display:flex;width:42px;height:42px;border:1px solid #ffffff80;border-radius:50%;background:#ffffff12;color:#fff;align-items:center;justify-content:center;flex-direction:column;gap:5px;cursor:pointer}
+ .menu-toggle span{display:block;width:17px;height:1.5px;background:#fff;border-radius:2px;transition:transform .2s}
+ .menu-toggle[aria-expanded="true"] span:first-child{transform:translateY(3.25px) rotate(45deg)}
+ .menu-toggle[aria-expanded="true"] span:last-child{transform:translateY(-3.25px) rotate(-45deg)}
+ .mobile-menu:not([hidden]){display:grid;position:absolute;top:calc(100% - 1px);left:19px;right:19px;padding:12px;background:rgba(7,27,39,.97);border:1px solid #ffffff28;border-radius:18px;box-shadow:0 22px 50px #06172266;backdrop-filter:blur(18px);z-index:10}
+ .mobile-menu a{padding:14px 13px;color:#fff;font-size:14px;font-weight:600;border-radius:10px}
+ .mobile-menu a:hover,.mobile-menu a:focus-visible{background:#ffffff14}
+ .hero{min-height:min(790px,94svh);padding:130px 0 70px;background-position:58% center}
+ .hero:before{background:linear-gradient(90deg,rgba(4,20,30,.82),rgba(4,20,30,.45)),linear-gradient(0deg,rgba(4,20,30,.38),transparent 62%)}
+ h1{font-size:clamp(54px,12vw,78px)}
+ .hero-copy{font-size:15px;line-height:1.8}
+ .hero-note{font-size:9px;line-height:1.8}
+ .trustgrid{grid-template-columns:1fr;gap:16px}
+ .trustitem{padding:0}
+ section{padding:76px 0}
+ .section-head{margin-bottom:32px}
+ .courses{grid-template-columns:1fr;gap:14px}
+ .course{padding:26px;min-height:0}
+ .course h3{margin:20px 0 10px}
+ .featuregrid,.placegrid{width:calc(100% - 38px);grid-template-columns:1fr;gap:28px}
+ .featurevisual{min-height:360px;aspect-ratio:4/3;order:0}
+ #instructor .featurevisual{min-height:390px;aspect-ratio:4/5}
+ #movil .featurevisual{min-height:340px}
+ .photo-gallery{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:clamp(140px,45vw,230px);gap:10px}
+ .photo-gallery figure:nth-child(1){grid-column:span 2;grid-row:span 1}
+ .photo-gallery figure:nth-child(2),.photo-gallery figure:nth-child(3){grid-column:span 1;grid-row:span 1}
+ .photo-gallery figure:nth-child(n+4){grid-column:span 1;grid-row:span 1}
+ .pricebox{padding:28px;border-radius:24px}
+ .price{font-size:40px;margin-top:18px}
+ .price small{text-align:left}
+ .contactgrid{display:block}
+ .contactgrid .btn{margin-top:14px;width:100%}
+ .review-grid{grid-template-columns:1fr;gap:12px}
+ .review-card{min-height:0;padding:24px}
+ .faq-cta{align-items:flex-start;flex-direction:column}
+ .foot{display:grid;gap:14px}
+ .foot-legal,.social{flex-wrap:wrap;gap:14px}
+ .whatsapp-float{right:14px;bottom:14px}
+}
+@media(max-width:390px){
+ .wrap,.featuregrid,.placegrid{width:calc(100% - 30px)}
+ .navcta{font-size:9px;padding:10px 11px}
+ .lang{padding:8px 10px}
+ .menu-toggle{width:39px;height:39px}
+ .hero-actions{align-items:stretch;flex-direction:column}
+ .hero-actions a{justify-content:center}
+ .hero-note{letter-spacing:.1em}
+}
+@media(prefers-reduced-motion:reduce){
+ .hero-content{animation:none}
+ .course,.review-card,.navlinks a:after,.menu-toggle span{transition:none}
+ .whatsapp-float{animation:none}
+}
+
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SportsActivityLocation","name":"Ik Nah Kite School","url":"https://iknah-kite-school.pages.dev/","email":"13kitesurf@gmail.com","telephone":"+5219861232465","address":{"@type":"PostalAddress","addressLocality":"El Cuyo","addressRegion":"Yucatán","addressCountry":"MX"}}</script>
 </head>
 <body>
-<header><div class="wrap nav"><a href="#" aria-label="Ik Nah Kite School, inicio"><img class="brand-logo" src="/assets/iknah-logo-real.webp" alt="Ik Nah Kite School" width="180" height="70" fetchpriority="high"></a><nav class="navlinks"><a href="#clases" data-es="Clases" data-en="Lessons">Clases</a><a href="#wing" data-es="Wing foil" data-en="Wing foil">Wing foil</a><a href="#nosotros" data-es="Nuestra historia" data-en="Our story">Nuestra historia</a><a href="#movil" data-es="Escuela móvil" data-en="Mobile school">Escuela móvil</a><a href="#instructor" data-es="Instructor" data-en="Instructor">Instructor</a><a href="#contacto" data-es="Contacto" data-en="Contact">Contacto</a></nav><div class="navright"><button class="lang" id="lang" type="button">EN</button><a class="navcta" href="https://wa.me/5219861232465" target="_blank" rel="noopener" data-es="Reserva tu clase ↗" data-en="Book a lesson ↗">Reserva tu clase ↗</a></div></div></header>
+<header><div class="wrap nav"><a href="#" aria-label="Ik Nah Kite School, inicio"><img class="brand-logo" src="/assets/iknah-logo-real.webp" alt="Ik Nah Kite School" width="180" height="70" fetchpriority="high"></a><nav class="navlinks"><a href="#clases" data-es="Clases" data-en="Lessons">Clases</a><a href="#wing" data-es="Wing foil" data-en="Wing foil">Wing foil</a><a href="#nosotros" data-es="Nuestra historia" data-en="Our story">Nuestra historia</a><a href="#movil" data-es="Escuela móvil" data-en="Mobile school">Escuela móvil</a><a href="#instructor" data-es="Instructor" data-en="Instructor">Instructor</a><a href="#contacto" data-es="Contacto" data-en="Contact">Contacto</a></nav><button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menú" aria-controls="mobile-menu" aria-expanded="false"><span></span><span></span></button><div class="navright"><div class="mobile-menu" id="mobile-menu" hidden><a href="#clases" data-es="Clases" data-en="Lessons">Clases</a><a href="#wing" data-es="Wing foil" data-en="Wing foil">Wing foil</a><a href="#nosotros" data-es="Nuestra historia" data-en="Our story">Nuestra historia</a><a href="#movil" data-es="Escuela móvil" data-en="Mobile school">Escuela móvil</a><a href="#instructor" data-es="Instructor" data-en="Instructor">Instructor</a><a href="#contacto" data-es="Contacto" data-en="Contact">Contacto</a></div><button class="lang" id="lang" type="button">EN</button><a class="navcta" href="https://wa.me/5219861232465" target="_blank" rel="noopener" data-es="Reserva tu clase ↗" data-en="Book a lesson ↗">Reserva tu clase ↗</a></div></div></header>
 <main>
 <section class="hero"><div class="wrap"><div class="hero-content"><div class="eyebrow">EL CUYO · YUCATÁN · MÉXICO</div><h1 data-es="Encuentra tu<br><em>elemento.</em>" data-en="Find your<br><em>element.</em>">Encuentra tu<br><em>elemento.</em></h1><p class="hero-copy" data-es="Aprende kitesurf y wing foil en las aguas y vientos de El Cuyo. Clases personales, acompañamiento cercano y equipo incluido para que disfrutes cada momento sobre el agua." data-en="Learn kitesurfing and wing foiling in the waters and winds of El Cuyo. Personal lessons, supportive coaching and equipment included so you can enjoy every moment on the water.">Aprende kitesurf y wing foil en las aguas y vientos de El Cuyo. Clases personales, acompañamiento cercano y equipo incluido para que disfrutes cada momento sobre el agua.</p><div class="hero-actions"><a class="btn" href="https://wa.me/5219861232465" target="_blank" rel="noopener" data-es="Hablemos por WhatsApp ↗" data-en="Let's talk on WhatsApp ↗">Hablemos por WhatsApp ↗</a><a class="btn-ghost" href="#clases" data-es="Explorar clases ↓" data-en="Explore lessons ↓">Explorar clases ↓</a></div><div class="hero-note">CLASES PRIVADAS · EQUIPO INCLUIDO · A TU RITMO</div></div></div></section>
 <div class="trust"><div class="wrap trustgrid"><div class="trustitem"><div class="trusticon">↗</div><div><strong data-es="Atención personal" data-en="Personal coaching">Atención personal</strong><span data-es="Clases adaptadas a tu nivel" data-en="Lessons adapted to your level">Clases adaptadas a tu nivel</span></div></div><div class="trustitem"><div class="trusticon">◉</div><div><strong data-es="Equipo incluido" data-en="Equipment included">Equipo incluido</strong><span data-es="Todo lo necesario para aprender" data-en="Everything you need to learn">Todo lo necesario para aprender</span></div></div><div class="trustitem"><div class="trusticon">⌁</div><div><strong data-es="En El Cuyo" data-en="Based in El Cuyo">En El Cuyo</strong><span data-es="Nos encontramos en tu alojamiento o spot acordado" data-en="Meet at your accommodation or agreed spot">Nos encontramos en tu alojamiento o spot acordado</span></div></div></div></div>
@@ -228,5 +355,24 @@ document.getElementById('lang').addEventListener('click',()=>{lang=lang==='es'?'
   }catch(error){console.warn('No se pudieron aplicar los ajustes editables; se conserva el contenido original.',error);}
 })();
 </script>
+
+<script>
+(()=>{
+ const button=document.getElementById('menu-toggle');
+ const menu=document.getElementById('mobile-menu');
+ if(!button||!menu)return;
+ const close=()=>{button.setAttribute('aria-expanded','false');button.setAttribute('aria-label','Abrir menú');menu.hidden=true;};
+ button.addEventListener('click',()=>{
+  const open=button.getAttribute('aria-expanded')!=='true';
+  button.setAttribute('aria-expanded',String(open));
+  button.setAttribute('aria-label',open?'Cerrar menú':'Abrir menú');
+  menu.hidden=!open;
+ });
+ menu.querySelectorAll('a').forEach(link=>link.addEventListener('click',close));
+ document.addEventListener('keydown',event=>{if(event.key==='Escape')close();});
+ document.addEventListener('click',event=>{if(!menu.hidden&&!menu.contains(event.target)&&!button.contains(event.target))close();});
+})();
+</script>
+
 </body>
 </html>
