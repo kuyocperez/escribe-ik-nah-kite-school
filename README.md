@@ -20,3 +20,7 @@ Render publicará el contenido de la raíz y asignará una dirección `.onrender
 
 ## Mantenimiento
 Editar textos y estilos directamente en `index.html`. Mantener la carpeta `imagenes/originales/` junto al archivo principal.
+
+
+## Vista previa
+Los cambios visuales de revisión se publican en la rama `preview/fotos-originales-memo`; no afectan producción.
