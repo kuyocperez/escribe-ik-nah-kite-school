@@ -359,16 +359,31 @@ footer{padding:34px 0;background:#061923}
 }
 
 
-/* Calidad fotográfica: conservar proporciones y no ampliar archivos pequeños. */
+/* Fotografía: mostrar solo archivos nítidos y conservar sus proporciones originales. */
 .hero{
+  background-image:none !important;
+  background-color:#0b2635 !important;
   background-size:auto !important;
   background-repeat:no-repeat !important;
-  background-position:center center !important;
 }
-.featurevisual{
-  background-size:auto !important;
+.hero:before{
+  background:linear-gradient(115deg,rgba(5,23,34,.34),rgba(5,23,34,.04)) !important;
+}
+#momento-kite .featurevisual{
+  background-size:contain !important;
+  background-position:center !important;
   background-repeat:no-repeat !important;
-  background-position:center center !important;
+}
+#movil .featurevisual,
+#instructor .featurevisual{
+  display:none !important;
+}
+#movil .featuregrid,
+#instructor .placegrid{
+  grid-template-columns:minmax(0,1fr) !important;
+  max-width:760px !important;
+  margin-left:auto !important;
+  margin-right:auto !important;
 }
 .photo-gallery figure{
   display:flex;
@@ -376,12 +391,13 @@ footer{padding:34px 0;background:#061923}
   align-items:center;
 }
 .photo-gallery img{
+  display:block;
   width:auto !important;
   max-width:100% !important;
   height:auto !important;
   object-fit:contain !important;
   transform:none !important;
-  filter:none;
+  filter:none !important;
 }
 
 </style>
