@@ -12,8 +12,8 @@
   "course2Price": "$1,500 MXN / hora",
   "course3Title": "Water Start Course",
   "course3Price": "$1,500 MXN / hora",
-  "heroPhoto": "assets/photos/iknah-jump.webp",
+  "heroPhoto": "",
   "experiencePhoto": "assets/photos/iknah-01.webp",
-  "mobilePhoto": "assets/photos/iknah-01.webp",
-  "instructorPhoto": "assets/photos/memo-instructor-walking.webp"
+  "mobilePhoto": "",
+  "instructorPhoto": ""
 }
