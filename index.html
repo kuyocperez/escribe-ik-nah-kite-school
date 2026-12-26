@@ -358,6 +358,32 @@ footer{padding:34px 0;background:#061923}
  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}
 }
 
+
+/* Calidad fotográfica: conservar proporciones y no ampliar archivos pequeños. */
+.hero{
+  background-size:auto !important;
+  background-repeat:no-repeat !important;
+  background-position:center center !important;
+}
+.featurevisual{
+  background-size:auto !important;
+  background-repeat:no-repeat !important;
+  background-position:center center !important;
+}
+.photo-gallery figure{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+.photo-gallery img{
+  width:auto !important;
+  max-width:100% !important;
+  height:auto !important;
+  object-fit:contain !important;
+  transform:none !important;
+  filter:none;
+}
+
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SportsActivityLocation","name":"Ik Nah Kite School","url":"https://iknah-kite-school.pages.dev/","email":"13kitesurf@gmail.com","telephone":"+5219861232465","address":{"@type":"PostalAddress","addressLocality":"El Cuyo","addressRegion":"Yucatán","addressCountry":"MX"}}</script>
 </head>
